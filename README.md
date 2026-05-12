@@ -15,7 +15,10 @@ Este es el frontend del sistema de punto de venta (POS) desarrollado como parte 
 git clone https://github.com/tu-usuario/pos-frontend.git
 cd pos-frontend
 npm install
+copy .env.template -> .env
 ```
+
+Llenar variables de entorno, levanta el backend y haz el seed del backend
 
 ## Uso
 
@@ -32,5 +35,3 @@ Abre [http://localhost:3000](http://localhost:3000) para ver la aplicación en t
 - Asegúrate de tener el backend corriendo para el funcionamiento completo.
 
 ---
-
-¡Éxitos programando!
